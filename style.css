@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: white;
+  width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+input {
+  width: 80%;
+  padding: 12px;
+  border: 2px solid #2575fc;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  margin: 15px 0;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 10px;
+  transition: 0.3s;
+}
+
+#checkBtn {
+  background: #28a745;
+}
+
+#checkBtn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+#restartBtn {
+  background: #dc3545;
+}
+
+#restartBtn:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
+
+#message {
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 30px;
+  margin-top: 15px;
+}
+
+#attempts {
+  color: #2575fc;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.tip {
+  margin-top: 20px;
+  background: #fff4cc;
+  color: #555;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+}
